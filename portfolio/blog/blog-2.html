@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Debugging my first update API | Sheikh Negar Sultana</title>
+<meta content="The request was sent, but the data did not come out right." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600;1,9..144,700&amp;family=Karla:wght@400;500;600;700&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="navbar" id="navbar">
+<div class="container nav-inner">
+<a class="logo" href="../index.html">Negar’s<span>&nbsp;/ portfolio</span></a>
+<nav aria-label="Main navigation" class="nav-links">
+<a class="nav-link" href="../index.html#home">Home</a>
+<a class="nav-link active" href="../index.html#blog">Blog</a>
+<a class="nav-link" href="../index.html#contact">Contact</a>
+</nav>
+</div>
+</header>
+<section class="detail-hero">
+<div class="container">
+<a class="back-link" href="../index.html#blog">← back to blog</a>
+<h1 class="detail-title">Debugging my first update API</h1>
+<div class="article-meta"><span class="blog-tag">Personal story</span></div>
+</div>
+</section>
+<article class="container article-body"><p class="lead">Creating data felt straightforward. Updating only part of it taught me to think more carefully.</p><h2>The setup</h2><p>While learning Express with TypeScript, I wrote a route to update a user in a PostgreSQL database and tested it in Postman.</p><h2>What went wrong</h2><p>Sending only a new name caused trouble, because my query also expected a password and tried to overwrite it with an empty value.</p><p>The request looked simple, so I had not thought about what happens to the fields I leave out.</p><h2>The fix</h2><p>I changed the query to use COALESCE. It takes the new value when there is one, and otherwise keeps the old value.</p><p><code>UPDATE users SET name = COALESCE($1, name), password = COALESCE($2, password), updated_at = NOW() WHERE id = $3 RETURNING *</code></p><h2>What I learned</h2><p>I now test partial updates, not just complete ones. I also check what the database returns, instead of assuming a request did what I meant.</p><p class="next"><a href="blog-1.html">Next story: Building a Bengali aquarium store →</a></p></article>
+<footer class="footer">
+<div class="footer-bottom">
+<p>© 2026 Sheikh Negar Sultana</p>
+</div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

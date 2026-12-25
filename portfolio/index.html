@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sheikh Negar Sultana | Full Stack Developer</title>
+<meta content="Portfolio of Sheikh Negar Sultana  Full Stack Developer. Projects, skills, stories and more." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600;1,9..144,700&amp;family=Karla:wght@400;500;600;700&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Scroll progress line -->
+<div class="progress-bar" id="progressBar"></div>
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+<div class="container nav-inner">
+<a class="logo" href="#home">Negar’s<span>&nbsp;/ portfolio</span></a>
+<nav aria-label="Main navigation" class="nav-links" id="navLinks">
+<a class="nav-link active" href="#home">Home</a>
+<a class="nav-link" href="#about">About</a>
+<a class="nav-link" href="#skills">Skills</a>
+<a class="nav-link" href="#education">Education</a>
+<a class="nav-link" href="#projects">Projects</a>
+<a class="nav-link" href="#blog">Blog</a>
+
+<a class="nav-link" href="#contact">Contact</a>
+</nav>
+<button aria-expanded="false" aria-label="Toggle menu" class="hamburger" id="hamburger">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
+<!-- ================= HERO  photo left, words right ================= -->
+<section class="hero" id="home">
+<div class="container hero-grid">
+<!-- LEFT: the portrait -->
+<div class="hero-img reveal">
+<div class="portrait-frame">
+<span aria-hidden="true" class="tape tl"></span>
+
+<div class="portrait">
+<img alt="Sheikh Negar Sultana" onerror="this.onerror=null;this.src='assets/avatar.svg'" src="assets/photo.jpg"/>
+</div>
+<!-- paper boat doodle (replace whole frame with your real photo before submission) -->
+<svg aria-hidden="true" class="boat" fill="none" height="52" viewbox="0 0 86 52" width="86">
+<path d="M10 30 L76 30 L62 46 L24 46 Z" fill="#fffdf6" stroke="#16324d" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M43 30 L43 6 L60 24 L43 24 Z" fill="#e07a5f" stroke="#16324d" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M43 24 L28 26 L43 30" fill="#177e89" stroke="#16324d" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M4 50 Q14 44 24 50 T44 50 T64 50 T84 50" fill="none" stroke="#177e89" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+</div>
+</div>
+<!-- RIGHT: the words -->
+<div class="hero-text">
+<p class="hero-kicker reveal">Hello, I go by </p>
+<h1 class="hero-name reveal">Sheikh Negar <em>Sultana</em></h1>
+<p class="hero-typed reveal">
+<span>Full Stack Developer</span><span aria-hidden="true" class="caret"></span>
+</p>
+<p class="hero-desc reveal">I build interfaces and learn what runs behind them, from APIs to databases.</p>
+<div class="hero-btns reveal">
+<a class="btn btn-primary" href="#home" onclick="alert('My resume is coming soon.');return false">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            Download Resume
+          </a>
+<a class="btn btn-outline" href="#projects">See the work</a>
+</div>
+<span class="margin-note reveal">find me elsewhere, too<svg class="note-arrow" aria-hidden="true" width="30" height="34" viewBox="0 0 30 34" fill="none" stroke="#1363DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6 Q24 6 18 29"/><path d="M12 23 L18 30 L24 24"/></svg></span>
+<!-- Social links (TODO: replace href with your real profiles) -->
+<div class="socials reveal">
+<a aria-label="GitHub" href="https://github.com/SheikhNegarSultana" rel="noopener" target="_blank" title="GitHub">
+<svg fill="currentColor" height="19" viewbox="0 0 24 24" width="19"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.05.78 2.13v3.16c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path></svg>
+</a>
+<a aria-label="LinkedIn" href="https://linkedin.com/in/sheikh-negar-sultana" rel="noopener" target="_blank" title="LinkedIn">
+<svg fill="currentColor" height="19" viewbox="0 0 24 24" width="19"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"></path></svg>
+</a>
+<a href="https://x.com/Negar_Sultana_" target="_blank" rel="noopener" aria-label="X" title="X"><b>X</b></a>
+
+
+</div>
+</div>
+</div>
+</section>
+<!-- tide line of tools -->
+<div aria-hidden="true" class="tide-line">
+<div class="tide-track"><span>HTML5</span><i class="sep">〜</i><span>CSS3</span><i class="sep">〜</i><span>JavaScript</span><i class="sep">〜</i><span>TypeScript</span><i class="sep">〜</i><span>React</span><i class="sep">〜</i><span>Node.js</span><i class="sep">〜</i><span>Express</span><i class="sep">〜</i><span>PostgreSQL</span><i class="sep">〜</i><span>Python</span><i class="sep">〜</i><span>Figma</span><i class="sep">〜</i><span>Git</span><i class="sep">〜</i><span>HTML5</span><i class="sep">〜</i><span>CSS3</span><i class="sep">〜</i><span>JavaScript</span><i class="sep">〜</i><span>TypeScript</span><i class="sep">〜</i><span>React</span><i class="sep">〜</i><span>Node.js</span><i class="sep">〜</i><span>Express</span><i class="sep">〜</i><span>PostgreSQL</span><i class="sep">〜</i><span>Python</span><i class="sep">〜</i><span>Figma</span><i class="sep">〜</i><span>Git</span><i class="sep">〜</i></div>
+</div>
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">About me</h2>
+</div>
+<div class="about-grid">
+<div class="about-text reveal">
+<p>Hi, I’m <strong>Sheikh Negar Sultana</strong>, a Full Stack Developer from Dhaka. My programming journey began during HSC, when I learned HTML and CSS and started building simple components. Seeing a few lines of code turn into something I could see on screen was so much fun that I wanted to keep going.</p>
+<p>That curiosity led me to study Computer Science and Engineering at Daffodil International University. Along the way I built projects like JolBondhu, a Bengali aquarium storefront, and NexusBank, a banking demo. I have also worked on research in cell segmentation using graph neural networks. These days I am learning TypeScript, Node.js, Express and PostgreSQL to understand what happens behind the screen.</p>
+<p>I enjoy building user interfaces, creating APIs and databases, and exploring machine learning. I like work where logic and design meet: it should run properly, and it should also look good and feel easy to use.</p>
+<p>Outside programming, I enjoy designing. Playing with colours, shapes and layouts is how I express my creative side. I am curious, I like learning by making things, and I want every project to be a little better than the last one.</p>
+<div class="about-facts"><div class="fact"><strong>Location:</strong> Dhaka, Bangladesh</div><div class="fact"><strong>Hobby:</strong> Designing</div></div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- ================= SKILLS ================= -->
+<section class="section alt" id="skills">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">Skills</h2>
+<p class="section-sub">What I am comfortable with and what I am still learning.</p>
+</div>
+<div class="skills-grid"><div class="skill-card reveal"><span class="skill-label">Frontend</span><div class="skill" data-level="75"><div class="skill-top"><span>HTML5 &amp; CSS3</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="75"><div class="skill-top"><span>JavaScript</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="75"><div class="skill-top"><span>Tailwind CSS &amp; DaisyUI</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="45"><div class="skill-top"><span>TypeScript</span><span>Learning</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="45"><div class="skill-top"><span>React</span><span>Learning</span></div><div class="bar"><div class="bar-fill"></div></div></div></div><div class="skill-card reveal"><span class="skill-label">Backend</span><div class="skill" data-level="45"><div class="skill-top"><span>Node.js &amp; Express</span><span>Learning</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="45"><div class="skill-top"><span>PostgreSQL</span><span>Learning</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="75"><div class="skill-top"><span>Python &amp; Flask</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div></div><div class="skill-card reveal"><span class="skill-label">Tools &amp; research</span><div class="skill" data-level="75"><div class="skill-top"><span>Git &amp; GitHub</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="75"><div class="skill-top"><span>Figma</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div><div class="skill" data-level="75"><div class="skill-top"><span>Graph neural networks</span><span>Comfortable</span></div><div class="bar"><div class="bar-fill"></div></div></div></div></div>
+
+</div>
+</section>
+<!-- ================= EDUCATION ================= -->
+<section class="section" id="education">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">Education</h2>
+</div>
+<div class="edu-grid">
+<div class="route">
+<div class="route-item reveal">
+<span class="route-dot"></span>
+<div class="route-card">
+<span class="route-year">September 2026</span>
+<h3>BSc in Computer Science &amp; Engineering</h3>
+<p class="route-place">Daffodil International University, Dhaka</p>
+<p class="route-desc">Undergraduate study in Computer Science and Engineering.</p>
+</div>
+</div>
+
+</div>
+<!-- Experience: none yet  honest fresher note -->
+
+</div>
+</div>
+</section>
+<!-- ================= UNIQUE: NIGHT-TIDE STATS ================= -->
+<section class="section stats" id="stats">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">By the numbers</h2>
+
+</div>
+<div class="stats-grid">
+<div class="stat-card reveal">
+<span class="stat-num" data-count="2">0</span>
+<span class="stat-label">Projects shipped</span>
+</div>
+<div class="stat-card reveal">
+<span class="stat-num" data-count="14">0</span>
+<span class="stat-label">Technologies learned</span>
+</div>
+<div class="stat-card reveal">
+<span class="stat-num" data-count="1">0</span>
+<span class="stat-label">Research project</span>
+</div>
+<div class="stat-card reveal">
+<span class="stat-num" data-count="2">0</span>
+<span class="stat-label">Stories written</span>
+</div>
+</div>
+
+</div>
+</section>
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">Projects</h2>
+<p class="section-sub">Open a project to see its stack, challenges and plans.</p>
+</div>
+<div class="projects-grid">
+<article class="project-card reveal">
+<div class="project-img">
+<img alt="JolBondhu screenshot" src="https://i.ibb.co.com/cKYfqMSS/Screenshot-From-2026-11-18-23-38-27.png" style="width:100%;height:100%;object-fit:cover;object-position:top"/>
+
+</div>
+<div class="project-body">
+<h3>JolBondhu</h3>
+<p>A Bengali-language aquarium storefront with a catalogue, cart, checkout page and fish compatibility checker.</p>
+<div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span></div>
+<a class="card-link" href="projects/project-1.html">View details →</a>
+</div>
+</article>
+<article class="project-card reveal">
+<div class="project-img">
+<img alt="NexusBank screenshot" src="https://i.ibb.co.com/Mx6J4dmq/Screenshot-From-2026-11-19-00-04-05.png" style="width:100%;height:100%;object-fit:cover;object-position:top"/>
+
+</div>
+<div class="project-body">
+<h3>NexusBank</h3>
+<p>A front-end banking demo with a dashboard for simulated deposits, withdrawals and transactions. It handles no real money.</p>
+<div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span></div>
+<a class="card-link" href="projects/project-2.html">View details →</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+<!-- ================= BLOG ================= -->
+<section class="section alt" id="blog">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">Blog</h2>
+<p class="section-sub">Not tutorials  real things that happened to me while coding.</p>
+</div>
+<div class="blog-grid">
+<article class="blog-card reveal">
+<div class="blog-meta"><span class="blog-tag">Personal story</span></div>
+<h3>Building a Bengali aquarium store</h3>
+<p>I wanted an aquarium shop that Bengali speakers could use comfortably.</p>
+<a class="read-more" href="blog/blog-1.html">Read the full story →</a>
+</article>
+<article class="blog-card reveal">
+<div class="blog-meta"><span class="blog-tag">Personal story</span></div>
+<h3>Debugging my first update API</h3>
+<p>The request was sent, but the data did not come out right.</p>
+<a class="read-more" href="blog/blog-2.html">Read the full story →</a>
+</article>
+</div>
+</div>
+</section>
+<!-- ================= VIDEO RESUME ================= -->
+
+<!-- ================= CONTACT ================= -->
+<section class="section alt" id="contact">
+<div class="container">
+<div class="section-head reveal">
+
+<h2 class="section-title">Contact</h2>
+<p class="section-sub">Whether it's an internship, a project, or just a good question  my inbox is open.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-cards reveal">
+<a class="contact-card" href="mailto:YOUR_EMAIL">
+<span class="contact-ico">✉</span>
+<div>
+<strong>Email</strong>
+<p>[Add your email]</p>
+</div>
+</a>
+
+
+
+</div>
+<form class="contact-form reveal" id="contactForm">
+<div class="form-row">
+<label for="name">Your name</label>
+<input id="name" name="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="form-row">
+<label for="email">Your email</label>
+<input id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+</div>
+<div class="form-row">
+<label for="message">Message</label>
+<textarea id="message" name="message" placeholder="Your message" required="" rows="5"></textarea>
+</div>
+<button class="btn btn-primary" type="submit">Send message</button>
+<p class="form-hint">This form opens your email app (no backend needed  perfect for static hosting).</p>
+</form>
+</div>
+</div>
+</section>
+<!-- ================= FOOTER ================= -->
+<div aria-hidden="true" class="wave-divider">
+<svg preserveaspectratio="none" viewbox="0 0 1440 70">
+<path d="M0,42 C160,64 320,10 480,30 C640,50 800,6 960,26 C1120,46 1280,14 1440,34 L1440,70 L0,70 Z" fill="#0d2033"></path>
+</svg>
+</div>
+<footer class="footer">
+<div class="container footer-inner">
+<div class="footer-col">
+<a class="logo" href="#home">Negar’s<span>&nbsp;/ portfolio</span></a>
+<p>Full Stack Developer from Dhaka, Bangladesh.</p>
+</div>
+<div class="footer-col">
+<h4>Quick links</h4>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Social</h4>
+<ul>
+<li><a href="https://github.com/SheikhNegarSultana" rel="noopener" target="_blank">GitHub</a></li>
+<li><a href="https://linkedin.com/in/sheikh-negar-sultana" rel="noopener" target="_blank">LinkedIn</a></li>
+<li><a href="https://x.com/Negar_Sultana_" target="_blank" rel="noopener">X</a></li>
+
+
+</ul>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 Sheikh Negar Sultana</p>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" id="backToTop">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
